@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lead Capture Automation</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #1f2933;
+    }
+
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 48px auto;
+      background: #ffffff;
+      border: 1px solid #d9e2ec;
+      border-radius: 8px;
+      padding: 32px;
+      box-sizing: border-box;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+    }
+
+    p {
+      margin: 0 0 24px;
+      color: #52606d;
+      line-height: 1.5;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 700;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      margin-bottom: 18px;
+      padding: 12px;
+      border: 1px solid #bcccdc;
+      border-radius: 6px;
+      box-sizing: border-box;
+      font: inherit;
+    }
+
+    textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    button {
+      display: inline-block;
+      padding: 12px 18px;
+      border: 0;
+      border-radius: 6px;
+      background: #0b6bcb;
+      color: #ffffff;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0958a8;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Lead Capture Automation</h1>
+    <p>Submit a new lead and generate an automated summary, priority score, and follow-up draft.</p>
+
+    <form action="/submit" method="post">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+
+      <label for="company">Company</label>
+      <input id="company" name="company" type="text" required>
+
+      <label for="service_needed">Service Needed</label>
+      <input id="service_needed" name="service_needed" type="text" required>
+
+      <label for="budget">Budget</label>
+      <input id="budget" name="budget" type="number" min="0" step="1" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" required></textarea>
+
+      <button type="submit">Submit Lead</button>
+    </form>
+  </main>
+</body>
+</html>

@@ -1,0 +1,19 @@
+created_at,name,email,company,service_needed,budget,message,summary,priority,follow_up_draft
+2026-04-28T09:15:00,Maya Brooks,maya.brooks@example.com,Green Table Cafe,Menu update,250,"We need a few menu changes added to our website next week.","Maya Brooks from Green Table Cafe is interested in Menu update. Message: We need a few menu changes added to our website next week.",low,"Hi Maya Brooks,
+
+Thanks for reaching out about Menu update. I reviewed your request and would be happy to discuss next steps. Could we schedule a short call later this week?
+
+Best,
+Your Name"
+2026-04-28T10:30:00,Jordan Lee,jordan.lee@example.com,Northside Fitness,Lead capture form,750,"We want a contact form that sends new membership inquiries to our team.","Jordan Lee from Northside Fitness is interested in Lead capture form. Message: We want a contact form that sends new membership inquiries to our team.",medium,"Hi Jordan Lee,
+
+Thanks for reaching out about Lead capture form. I reviewed your request and would be happy to discuss next steps. Could we schedule a short call within the next 2 business days?
+
+Best,
+Your Name"
+2026-04-28T11:45:00,Nina Patel,nina.patel@example.com,BrightPath Dental,Emergency landing page,1800,"We need an urgent landing page for a weekend promotion and want it live quickly.","Nina Patel from BrightPath Dental is interested in Emergency landing page. Message: We need an urgent landing page for a weekend promotion and want it live quickly.",high,"Hi Nina Patel,
+
+Thanks for reaching out about Emergency landing page. I reviewed your request and would be happy to discuss next steps. Could we schedule a short call today?
+
+Best,
+Your Name"

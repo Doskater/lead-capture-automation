@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lead Saved</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #1f2933;
+    }
+
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 48px auto;
+      background: #ffffff;
+      border: 1px solid #d9e2ec;
+      border-radius: 8px;
+      padding: 32px;
+      box-sizing: border-box;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+    }
+
+    h2 {
+      margin-top: 28px;
+      font-size: 1.1rem;
+    }
+
+    p {
+      line-height: 1.5;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      background: #f0f4f8;
+      border: 1px solid #d9e2ec;
+      border-radius: 6px;
+      padding: 16px;
+      line-height: 1.5;
+      font-family: Arial, sans-serif;
+    }
+
+    .priority {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 6px;
+      background: #e6f6ff;
+      color: #075985;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 24px;
+      color: #0b6bcb;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Lead Saved</h1>
+    <p>{{ name }} has been added to the lead CSV file.</p>
+
+    <h2>Summary</h2>
+    <p>{{ summary }}</p>
+
+    <h2>Priority</h2>
+    <p><span class="priority">{{ priority }}</span></p>
+
+    <h2>Follow-up Draft</h2>
+    <pre>{{ follow_up_draft }}</pre>
+
+    <a href="/">Add another lead</a>
+  </main>
+</body>
+</html>
